@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://chengzicv.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/chengzicv-logo-dark.webp">
-      <img src="assets/chengzicv-logo-light.webp" width="250" alt="橙子简历">
+      <source media="(prefers-color-scheme: dark)" srcset="https://assets.onlybuiltcounts.cn/chengzicv/brand/chengzicv-horizontal-reversed-1126x353-v1.webp">
+      <img src="https://assets.onlybuiltcounts.cn/chengzicv/brand/chengzicv-horizontal-full-color-512x161-v1.webp" width="250" alt="橙子简历">
     </picture>
   </a>
 </p>
@@ -12,11 +12,11 @@
 <p align="center">
   <a href="catalog/merged-catalog.json">查看 5,658 项索引</a> ·
   <a href="INTEGRATION.md">接入指南</a> ·
-  <a href="https://github.com/chengzicv/.github/releases/download/readme-media/chengzicv-icons.mp4">下载 18 秒演示</a>
+  <a href="https://assets.onlybuiltcounts.cn/chengzicv/github/icons/chengzicv-icons-1d8b3adec00e.mp4">观看 18 秒演示</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chengzicv/.github/releases/download/readme-media/chengzicv-icons.mp4"><img src="assets/editor-demo.webp" alt="橙子简历编辑器按名称匹配校徽和企业标志，区分独立学院与母校" width="100%"></a>
+  <a href="https://assets.onlybuiltcounts.cn/chengzicv/github/icons/chengzicv-icons-1d8b3adec00e.mp4"><img src="https://assets.onlybuiltcounts.cn/chengzicv/github/icons/editor-demo-preview-cd2923aeb77f.webp" alt="输入学校名称，自动匹配校徽。点击查看完整演示" width="100%"></a>
 </p>
 
 ## 图标目录
